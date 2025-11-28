@@ -1,0 +1,11 @@
+# Render dashboard configuration (optional). When you connect this repo in Render, it can use these settings.
+# web services named 'allymenafrica-web' that runs `npm start`.
+services:
+  - type: web
+    name: allymenafrica-web
+    env: node
+    plan: free
+    repo: <repo>
+    branch: main
+    buildCommand: ""
+    startCommand: "npm start"
